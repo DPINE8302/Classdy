@@ -57,6 +57,10 @@ npm run build
 
 Supporting browsers can install Classdy from their browser menu after the manifest and service worker load. The service worker caches only same-origin app assets and replaces old cache versions on activation.
 
+## GitHub Pages
+
+`npm run build:pages` generates the build for the [Classdy Pages app](https://dpine8302.github.io/Classdy/app/). Publish the contents of `dist/` beneath `app/` on the Pages publishing branch. The production build preloads the complete app shell and local assets before offline mode becomes available.
+
 ## Testing
 
 The automated suite covers schedule selection, local dates, overlaps, attendance/grace/holidays, schedule duplication, task overdue behavior, backup migration/recovery, import validation, and Thai/English assistant queries. Run `npm run test` before every release.
